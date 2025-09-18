@@ -1,0 +1,9 @@
+@font-face {
+	font-family: 'SoyuzGrotesk-Bold';
+	src: url('./soyuzgrotesk-bold.eot'); /* IE 9 Compatibility Mode */
+	src: 
+		url('./soyuzgrotesk-bold.woff2') format('woff2'), /* Super Modern Browsers */
+		url('./soyuzgrotesk-bold.woff') format('woff'), /* Firefox >= 3.6, any other modern browser */
+		url('./soyuzgrotesk-bold.ttf') format('truetype'), /* Safari, Android, iOS */
+		url('./soyuzgrotesk-bold.svg') format('svg'); /* Chrome < 4, Legacy iOS */
+}
